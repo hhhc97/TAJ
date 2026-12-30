@@ -1,6 +1,6 @@
 // تاج شمس بغداد — Service Worker (يخلي التطبيق يشتغل بدون إنترنت)
 // عند أي تحديث للتطبيق غيّر رقم النسخة تحت حتى يتحدث عند المستخدمين
-const VER = 'tsb-v40';
+const VER = 'tsb-v41';
 const SHELL = [
   './', './index.html','./app.js','./app.css', './manifest.webmanifest', './data.json', './cloud.js',
   './icons/icon-192.png', './icons/icon-512.png',
